@@ -1,0 +1,6 @@
+markdown
+pygments
+jinja2
+questionary
+rich
+beautifulsoup4

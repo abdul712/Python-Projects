@@ -8,9 +8,9 @@ A detailed list of all planned and completed Python scripts in this repository. 
 
 | Status | Count |
 |--------|-------|
-| Completed | 1 |
+| Completed | 20 |
 | In Progress | 0 |
-| Planned | 19 |
+| Planned | 0 |
 | **Total** | **20** |
 
 ---
@@ -33,7 +33,10 @@ Generate realistic fake data files using the [Faker](https://github.com/joke2k/f
 
 ---
 
-## 2. Password Manager — Planned
+## 2. Password Manager — Completed
+
+**Folder:** [`password-manager/`](password-manager/)
+**Script:** [`password_manager.py`](password-manager/password_manager.py)
 
 Secure local password manager with AES encryption. Store, retrieve, search, and generate strong passwords from the terminal. Master password unlocks an encrypted vault stored locally.
 
@@ -49,7 +52,10 @@ Secure local password manager with AES encryption. Store, retrieve, search, and 
 
 ---
 
-## 3. File Organizer — Planned
+## 3. File Organizer — Completed
+
+**Folder:** [`file-organizer/`](file-organizer/)
+**Script:** [`file_organizer.py`](file-organizer/file_organizer.py)
 
 Automatically sort and organize files in a directory by file type, date, size, or custom rules. Supports dry-run mode to preview changes before applying.
 
@@ -65,7 +71,10 @@ Automatically sort and organize files in a directory by file type, date, size, o
 
 ---
 
-## 4. Web Scraper Toolkit — Planned
+## 4. Web Scraper Toolkit — Completed
+
+**Folder:** [`web-scraper/`](web-scraper/)
+**Script:** [`web_scraper.py`](web-scraper/web_scraper.py)
 
 Configurable web scraper that extracts data from websites and saves it in structured formats. Supports CSS selectors and XPath for targeting elements.
 
@@ -81,7 +90,10 @@ Configurable web scraper that extracts data from websites and saves it in struct
 
 ---
 
-## 5. API Request Tester — Planned
+## 5. API Request Tester — Completed
+
+**Folder:** [`api-tester/`](api-tester/)
+**Script:** [`api_tester.py`](api-tester/api_tester.py)
 
 Interactive tool for testing REST APIs. Save request profiles, view formatted responses, and track request history.
 
@@ -97,7 +109,10 @@ Interactive tool for testing REST APIs. Save request profiles, view formatted re
 
 ---
 
-## 6. PDF Toolkit — Planned
+## 6. PDF Toolkit — Completed
+
+**Folder:** [`pdf-toolkit/`](pdf-toolkit/)
+**Script:** [`pdf_toolkit.py`](pdf-toolkit/pdf_toolkit.py)
 
 All-in-one PDF manipulation tool. Merge multiple PDFs, split pages, compress file size, add watermarks, and extract text.
 
@@ -113,7 +128,10 @@ All-in-one PDF manipulation tool. Merge multiple PDFs, split pages, compress fil
 
 ---
 
-## 7. Image Batch Processor — Planned
+## 7. Image Batch Processor — Completed
+
+**Folder:** [`image-processor/`](image-processor/)
+**Script:** [`image_processor.py`](image-processor/image_processor.py)
 
 Process multiple images at once — resize, convert formats, compress, add watermarks, and apply basic filters.
 
@@ -129,7 +147,10 @@ Process multiple images at once — resize, convert formats, compress, add water
 
 ---
 
-## 8. Markdown to HTML Converter — Planned
+## 8. Markdown to HTML Converter — Completed
+
+**Folder:** [`markdown-converter/`](markdown-converter/)
+**Script:** [`markdown_converter.py`](markdown-converter/markdown_converter.py)
 
 Convert Markdown files to styled HTML pages. Supports multiple themes, syntax highlighting for code blocks, and table of contents generation.
 
@@ -145,7 +166,10 @@ Convert Markdown files to styled HTML pages. Supports multiple themes, syntax hi
 
 ---
 
-## 9. System Monitor Dashboard — Planned
+## 9. System Monitor Dashboard — Completed
+
+**Folder:** [`system-monitor/`](system-monitor/)
+**Script:** [`system_monitor.py`](system-monitor/system_monitor.py)
 
 Real-time terminal dashboard displaying system resource usage — CPU, memory, disk, network, and running processes.
 
@@ -161,7 +185,10 @@ Real-time terminal dashboard displaying system resource usage — CPU, memory, d
 
 ---
 
-## 10. Expense Tracker — Planned
+## 10. Expense Tracker — Completed
+
+**Folder:** [`expense-tracker/`](expense-tracker/)
+**Script:** [`expense_tracker.py`](expense-tracker/expense_tracker.py)
 
 Track personal expenses with categories, monthly budgets, and visual reports. Data stored locally in SQLite.
 
@@ -177,7 +204,10 @@ Track personal expenses with categories, monthly budgets, and visual reports. Da
 
 ---
 
-## 11. Email Sender — Planned
+## 11. Email Sender — Completed
+
+**Folder:** [`email-sender/`](email-sender/)
+**Script:** [`email_sender.py`](email-sender/email_sender.py)
 
 Send emails programmatically via SMTP — supports bulk sending, templates, attachments, and scheduling.
 
@@ -193,7 +223,10 @@ Send emails programmatically via SMTP — supports bulk sending, templates, atta
 
 ---
 
-## 12. Log File Analyzer — Planned
+## 12. Log File Analyzer — Completed
+
+**Folder:** [`log-analyzer/`](log-analyzer/)
+**Script:** [`log_analyzer.py`](log-analyzer/log_analyzer.py)
 
 Parse and analyze log files to find patterns, count errors, and generate human-readable summaries.
 
@@ -209,7 +242,10 @@ Parse and analyze log files to find patterns, count errors, and generate human-r
 
 ---
 
-## 13. Database Backup Tool — Planned
+## 13. Database Backup Tool — Completed
+
+**Folder:** [`db-backup/`](db-backup/)
+**Script:** [`db_backup.py`](db-backup/db_backup.py)
 
 Automated backup and restore for databases. Supports SQLite, PostgreSQL, and MySQL with compression and scheduling.
 
@@ -225,7 +261,10 @@ Automated backup and restore for databases. Supports SQLite, PostgreSQL, and MyS
 
 ---
 
-## 14. QR Code Generator — Planned
+## 14. QR Code Generator — Completed
+
+**Folder:** [`qr-code-generator/`](qr-code-generator/)
+**Script:** [`qr_generator.py`](qr-code-generator/qr_generator.py)
 
 Generate QR codes from text, URLs, Wi-Fi credentials, or vCard contact information with customizable styling.
 
@@ -241,7 +280,10 @@ Generate QR codes from text, URLs, Wi-Fi credentials, or vCard contact informati
 
 ---
 
-## 15. Text File Diff Tool — Planned
+## 15. Text File Diff Tool — Completed
+
+**Folder:** [`text-diff/`](text-diff/)
+**Script:** [`text_diff.py`](text-diff/text_diff.py)
 
 Compare two text files side-by-side with highlighted differences. Supports merge mode for resolving conflicts.
 
@@ -257,7 +299,10 @@ Compare two text files side-by-side with highlighted differences. Supports merge
 
 ---
 
-## 16. Cron Job Manager — Planned
+## 16. Cron Job Manager — Completed
+
+**Folder:** [`cron-manager/`](cron-manager/)
+**Script:** [`cron_manager.py`](cron-manager/cron_manager.py)
 
 Create, list, edit, and manage scheduled tasks with a user-friendly terminal interface instead of raw crontab syntax.
 
@@ -273,7 +318,10 @@ Create, list, edit, and manage scheduled tasks with a user-friendly terminal int
 
 ---
 
-## 17. JSON/YAML/TOML Converter — Planned
+## 17. JSON/YAML/TOML Converter — Completed
+
+**Folder:** [`config-converter/`](config-converter/)
+**Script:** [`config_converter.py`](config-converter/config_converter.py)
 
 Convert between JSON, YAML, and TOML configuration file formats with validation, formatting, and schema checking.
 
@@ -289,7 +337,10 @@ Convert between JSON, YAML, and TOML configuration file formats with validation,
 
 ---
 
-## 18. Git Repository Analyzer — Planned
+## 18. Git Repository Analyzer — Completed
+
+**Folder:** [`git-analyzer/`](git-analyzer/)
+**Script:** [`git_analyzer.py`](git-analyzer/git_analyzer.py)
 
 Analyze a git repository to generate stats on commits, contributors, code churn, file activity, and more.
 
@@ -305,7 +356,10 @@ Analyze a git repository to generate stats on commits, contributors, code churn,
 
 ---
 
-## 19. Environment Variable Manager — Planned
+## 19. Environment Variable Manager — Completed
+
+**Folder:** [`env-manager/`](env-manager/)
+**Script:** [`env_manager.py`](env-manager/env_manager.py)
 
 Manage `.env` files across multiple projects. Support encryption for sensitive values, validation, and comparison between environments.
 
@@ -321,7 +375,10 @@ Manage `.env` files across multiple projects. Support encryption for sensitive v
 
 ---
 
-## 20. Network Port Scanner — Planned
+## 20. Network Port Scanner — Completed
+
+**Folder:** [`port-scanner/`](port-scanner/)
+**Script:** [`port_scanner.py`](port-scanner/port_scanner.py)
 
 Scan local or remote hosts for open ports with service detection and formatted reports.
 

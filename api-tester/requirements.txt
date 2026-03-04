@@ -1,0 +1,4 @@
+requests
+questionary
+rich
+pyyaml
