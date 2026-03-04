@@ -1,0 +1,2 @@
+duckdb>=1.0.0
+XlsxWriter>=3.1.0

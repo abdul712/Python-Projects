@@ -8,10 +8,10 @@ A detailed list of all planned and completed Python scripts in this repository. 
 
 | Status | Count |
 |--------|-------|
-| Completed | 20 |
+| Completed | 23 |
 | In Progress | 0 |
 | Planned | 0 |
-| **Total** | **20** |
+| **Total** | **23** |
 
 ---
 
@@ -391,6 +391,67 @@ Scan local or remote hosts for open ports with service detection and formatted r
 - Concurrent scanning for speed
 
 **Tech:** Python, socket, concurrent.futures, rich
+
+---
+
+## 21. File Format Converter — Completed
+
+**Folder:** [`file-converter/`](file-converter/)
+**Script:** [`file_converter.py`](file-converter/file_converter.py)
+
+Convert between image formats and data formats from the command line. Supports batch conversion of entire directories.
+
+**Features:**
+- Image conversion: JPEG, PNG, WEBP, BMP, TIFF, GIF, ICO with quality control
+- Data conversion: CSV to JSON, JSON to CSV, JSON to YAML, YAML to JSON, XML to JSON
+- Batch mode for converting all images in a directory
+- RGBA to RGB handling for JPEG compatibility
+- Automatic format detection from file extensions
+
+**Tech:** Python, Pillow, PyYAML
+
+---
+
+## 22. File Compressor — Completed
+
+**Folder:** [`file-compressor/`](file-compressor/)
+**Script:** [`file_compressor.py`](file-compressor/file_compressor.py)
+
+Compress and decompress files and directories using multiple compression algorithms. Zero external dependencies — uses only Python standard library.
+
+**Features:**
+- Formats: ZIP, GZIP, TAR.GZ/TGZ, BZ2, LZMA/XZ
+- Configurable compression level (1-9)
+- Archive info viewer with file listing and compression ratio
+- Auto-detect format on decompression
+- Human-readable size reporting and timing
+
+**Tech:** Python (stdlib only: zipfile, gzip, tarfile, bz2, lzma)
+
+---
+
+## 23. ETL Comparator — Completed
+
+**Folder:** [`etl-comparator/`](etl-comparator/)
+**Script:** [`etl_comparator.py`](etl-comparator/etl_comparator.py)
+
+High-performance source vs target data comparison tool for ETL pipeline validation. Designed to handle millions of records (GB-scale CSV/TSV/Parquet files) using DuckDB as the analytics engine instead of Pandas for speed and memory efficiency.
+
+**Features:**
+- DuckDB engine: handles billions of rows, streams data without loading everything into RAM
+- 9-tab Excel dashboard report with conditional formatting and KPI cards
+- Schema comparison: column names, data types, column order, missing columns
+- Row count and key matching: matched, source-only, target-only records with samples
+- Value-level mismatch detection: per-column mismatch counts with sample values
+- Null/missing value analysis across both datasets
+- Duplicate key detection with sample groups
+- Numeric statistics: min, max, mean, stddev, median, P25, P75, sum
+- Value distribution comparison for low-cardinality columns
+- Data quality metrics: completeness, uniqueness, empty strings
+- Composite key support, custom delimiters, Parquet file support
+- Configurable memory limits and thread count for performance tuning
+
+**Tech:** Python, DuckDB, XlsxWriter
 
 ---
 

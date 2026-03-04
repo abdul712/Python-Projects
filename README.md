@@ -1,8 +1,8 @@
 # Python Projects
 
-A collection of 20 practical, interactive Python scripts for everyday tasks — data generation, file management, security, networking, automation, and more. Every script features polished arrow-key terminal menus, comprehensive error handling, and detailed inline documentation.
+A collection of 23 practical Python scripts for everyday tasks — data generation, file management, security, networking, automation, ETL validation, and more. Every script features comprehensive error handling and detailed inline documentation.
 
-**23,900+ lines of Python** | **20 production-ready tools** | **All interactive with rich terminal UI**
+**25,800+ lines of Python** | **23 production-ready tools** | **CLI-first with rich terminal output**
 
 ## Quick Start
 
@@ -49,6 +49,9 @@ python3 password_manager.py
 | 18 | [Git Repository Analyzer](git-analyzer/) | Analyze commits, contributors, code churn, and generate charts and reports | 1,527 | Completed |
 | 19 | [Environment Variable Manager](env-manager/) | Manage .env files with encryption, comparison, template generation, and code scanning | 1,307 | Completed |
 | 20 | [Network Port Scanner](port-scanner/) | Scan hosts for open ports with service detection, banner grabbing, and network sweeps | 1,213 | Completed |
+| 21 | [File Format Converter](file-converter/) | Convert between image formats (JPEG, PNG, WEBP, etc.) and data formats (CSV, JSON, YAML, XML) | 236 | Completed |
+| 22 | [File Compressor](file-compressor/) | Compress and decompress files using ZIP, GZIP, TAR.GZ, BZ2, and XZ/LZMA | 263 | Completed |
+| 23 | [ETL Comparator](etl-comparator/) | High-performance source vs target data comparison for millions of records with Excel dashboard reports | 1,452 | Completed |
 
 > **Status Legend:** `Completed` — ready to use | `In Progress` — actively being built | `Planned` — on the roadmap
 
@@ -79,6 +82,9 @@ Python-Projects/
 ├── system-monitor/              # System resource monitor
 ├── text-diff/                   # File comparison and merge
 ├── web-scraper/                 # Web data extraction
+├── file-converter/              # Image and data format converter
+├── file-compressor/             # File compression/decompression
+├── etl-comparator/              # ETL source vs target comparator
 └── docs/plans/                  # Design docs and plans
 ```
 
@@ -113,6 +119,9 @@ All scripts use **arrow-key menus** (via [questionary](https://github.com/tmbo/q
 - **File Organizer** — 50+ file type mappings, duplicate detection via SHA-256, undo support
 - **PDF Toolkit** — 12 operations including merge, split, watermark, encrypt
 - **Config Converter** — Bidirectional JSON/YAML/TOML with schema validation and deep diff
+- **File Converter** — JPEG/PNG/WEBP/BMP/TIFF image conversion + CSV/JSON/YAML/XML data conversion
+- **File Compressor** — ZIP, GZIP, TAR.GZ, BZ2, XZ compression with archive info viewer
+- **ETL Comparator** — DuckDB-powered comparison of GB-scale files with 9-tab Excel dashboard reports
 
 ### Productivity
 - **Expense Tracker** — SQLite storage, budgets, matplotlib charts, recurring expenses
