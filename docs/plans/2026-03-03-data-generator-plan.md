@@ -1,7 +1,5 @@
 # Data Generator Implementation Plan
 
-> **For Claude:** REQUIRED SUB-SKILL: Use superpowers:executing-plans to implement this plan task-by-task.
-
 **Goal:** Build an interactive Python script that generates fake data files (CSV, Excel, JSON, XML) using Faker, with polished terminal menus via questionary.
 
 **Architecture:** Single-script design with a category registry (dict mapping category names to Faker method configs), a data generation engine using pandas DataFrames, and file exporters per format. User interaction handled by questionary menus.
