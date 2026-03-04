@@ -1,0 +1,5 @@
+faker
+questionary
+pandas
+openpyxl
+lxml
